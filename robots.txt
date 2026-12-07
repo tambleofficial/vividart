@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /edit
+Disallow: /api/
+Disallow: /seo/
 
-Sitemap: https://vividart.pages.dev/sitemap.xml
+Sitemap: https://vividart.kr/sitemap.xml

@@ -22,3 +22,9 @@
 
 /content/*
   Cache-Control: no-cache
+
+/seo/*
+  X-Robots-Tag: noindex
+
+/edit
+  X-Robots-Tag: noindex

@@ -104,7 +104,7 @@ function mountComp(name, props, host){
 }
 function unmount(inst){ if (!inst) return; inst.__kids.forEach(unmount); inst.__dead = true; if (inst.componentWillUnmount) inst.componentWillUnmount(); }
 var ROUTES = { home: 'Home', brand: 'Brand', program: 'Program', work: 'Work', 'case': 'Case', journal: 'Journal', contact: 'Contact' };
-var TITLES = { home: 'VIVID ART — Personal Design Studio', brand: 'BRAND — VIVID ART', program: 'PROGRAM — VIVID ART', work: 'WORK — VIVID ART', 'case': 'CASE — VIVID ART', journal: 'JOURNAL — VIVID ART', contact: 'CONTACT — VIVID ART' };
+var TITLES = {"home":"창원 눈썹문신·두피문신 비비드아트 | 상남동 헤어라인 반영구","brand":"창원 반영구 대표원장 소개 | 비비드아트 10년의 디자인 기준","program":"창원 두피문신 SMP·헤어라인·눈썹 반영구 프로그램 | 비비드아트","work":"창원 헤어라인 문신·눈썹 디자인 사례 | 비비드아트 디자인 노트","case":"창원 눈썹·헤어라인 작업 사례 상세 | 비비드아트","journal":"두피 SMP·눈썹 디자인·시술 후 관리 안내 | 비비드아트 저널","contact":"상남동 눈썹문신 예약·오시는 길 | 창원 비비드아트"};
 var app = document.getElementById('app'), cur = null;
 function go(){
   var h = location.hash.replace(/^#\/?/, '').split('/'); var ps = location.pathname.replace(/^\/+|\/+$/g,'').split('/')[0].replace(/\.html$/,''); var page = ROUTES[h[0]] ? h[0] : (ROUTES[ps] ? ps : 'home'); var arg = h[1] || '';
